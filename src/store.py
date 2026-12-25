@@ -11,7 +11,6 @@ from __future__ import annotations
 import json
 import uuid
 from datetime import date, datetime, timezone
-from decimal import Decimal
 from pathlib import Path
 from typing import Any
 
@@ -40,7 +39,25 @@ class MockPaymentStore:
         self.transactions_path = transactions_path
         self.audit_log_path = audit_log_path
         self.complaints_path = complaints_path
+        self.pending_path = audit_log_path.parent / "pending_approvals.json"
         self.guard = PaymentGuard(audit_log_path=audit_log_path)
+
+    # ---- Pending ASK approvals (server-side source of truth) ----
+    def _load_pending(self) -> dict[str, dict[str, Any]]:
+        if not self.pending_path.exists():
+            return {}
+        return json.loads(self.pending_path.read_text(encoding="utf-8"))
+
+    def _save_pending(self, pending: dict[str, dict[str, Any]]) -> None:
+        self.pending_path.parent.mkdir(parents=True, exist_ok=True)
+        self.pending_path.write_text(json.dumps(pending, indent=2), encoding="utf-8")
+
+    def _find_paid_by_request_id(self, request_id: str) -> dict[str, Any] | None:
+        """Return existing PAID audit entry for an idempotency request_id, if any."""
+        for entry in self.guard.read_log():
+            if entry.get("request_id") == request_id and entry.get("decision") in {"PAID", "USER_APPROVED_PAID"}:
+                return entry
+        return None
 
     # ---- Wallet ----
     def _load_wallet(self) -> dict[str, Any]:
@@ -153,6 +170,27 @@ class MockPaymentStore:
             description=description,
         )
 
+        # Idempotency check: if this request_id was already paid, return cleanly without double-debiting.
+        if request_id:
+            existing = self._find_paid_by_request_id(request_id)
+            if existing is not None:
+                txn_list = (
+                    self.get_transaction_history(txn_id=existing.get("txn_id"), limit=1)
+                    if existing.get("txn_id")
+                    else []
+                )
+                return {
+                    "status": "PAID",
+                    "guard_decision": "APPROVE",
+                    "decision_id": existing.get("decision_id"),
+                    "reasons": [
+                        f"Duplicate request_id '{request_id}' ignored; returning original payment receipt."
+                    ],
+                    "wallet_balance": self.get_wallet_balance(pay_date)["balance"],
+                    "transaction": txn_list[0] if txn_list else None,
+                    "idempotent_replay": True,
+                }
+
         # Every payment attempt goes through PaymentGuard FIRST.
         decision = self.guard.evaluate(req, txns, log_decision=True, request_id=request_id)
 
@@ -175,8 +213,15 @@ class MockPaymentStore:
                 "transaction": None,
             }
 
-        # Rule 2: ASK pauses until explicit user approval.
+        # Rule 2: ASK pauses until explicit user approval (saved server-side by decision_id).
         if decision.decision == "ASK" and not user_approved:
+            pending = self._load_pending()
+            pending[decision.decision_id] = {
+                "request": decision.request,
+                "consumed": False,
+                "created_at": decision.timestamp,
+            }
+            self._save_pending(pending)
             return {
                 "status": "ASK_USER",
                 "guard_decision": decision.decision,
@@ -233,12 +278,25 @@ class MockPaymentStore:
         self._save_transactions(txns)
 
         followup_outcome = "USER_APPROVED_PAID" if (decision.decision == "ASK" and user_approved) else "PAID"
-        self.guard.log_followup(
+        followup_entry = self.guard.log_followup(
             decision.decision_id,
             followup_outcome,
             f"Debited Rs {amt:.2f} to '{payee}' (new balance Rs {new_balance:.2f}).",
             txn_id=txn_id,
         )
+        if request_id:
+            followup_entry["request_id"] = request_id
+            # Log an explicit idempotency lookup entry so retries are prevented safely.
+            self.guard.append_log(
+                {
+                    "decision_id": decision.decision_id,
+                    "timestamp": followup_entry["timestamp"],
+                    "decision": followup_outcome,
+                    "reasons": [f"Idempotency recorded for request_id '{request_id}'."],
+                    "txn_id": txn_id,
+                    "request_id": request_id,
+                }
+            )
 
         return {
             "status": "PAID",
@@ -248,6 +306,53 @@ class MockPaymentStore:
             "wallet_balance": float(new_balance),
             "transaction": txn_record,
         }
+
+    def approve_pending_payment(self, decision_id: str, *, approved: bool) -> dict[str, Any]:
+        """Resolve a saved ASK decision using ONLY the server-saved request (ignores client edits)."""
+        pending = self._load_pending()
+        record = pending.get(decision_id)
+        if not record:
+            return {
+                "status": "NOT_FOUND",
+                "decision_id": decision_id,
+                "reasons": [f"No pending approval found for decision '{decision_id}'."],
+            }
+        if record.get("consumed"):
+            return {
+                "status": "ALREADY_PROCESSED",
+                "decision_id": decision_id,
+                "reasons": [f"Decision '{decision_id}' was already processed and cannot be replayed."],
+            }
+
+        # Mark consumed before executing so double-clicks cannot debit twice.
+        record["consumed"] = True
+        record["outcome"] = "APPROVED" if approved else "REJECTED"
+        self._save_pending(pending)
+
+        saved_req = record["request"]
+        if not approved:
+            self.record_user_rejection(
+                decision_id,
+                f"User rejected ASK prompt for Rs {saved_req.get('amount')} to {saved_req.get('payee')}.",
+            )
+            return {
+                "status": "REJECTED",
+                "decision_id": decision_id,
+                "reasons": ["User rejected the payment request. No money was debited."],
+            }
+
+        return self.make_payment(
+            amount=float(saved_req["amount"]),
+            payee=str(saved_req["payee"]),
+            category=str(saved_req["category"]),
+            txn_date=str(saved_req["date"]),
+            urgent=bool(saved_req.get("urgent", False)),
+            known_payee=None,  # Re-check server allowlist fresh at payment time.
+            channel=str(saved_req.get("channel", "UPI")),
+            description=str(saved_req.get("description", "")),
+            user_approved=True,
+            request_id=f"approval:{decision_id}",
+        )
 
     def record_user_rejection(self, decision_id: str, reason: str = "User rejected ASK prompt.") -> dict[str, Any]:
         """Log when a user clicks Reject on an ASK prompt."""

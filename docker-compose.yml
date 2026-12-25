@@ -1,0 +1,52 @@
+# Run both Agent Payment Guard services with one command:
+#   docker compose up --build
+#
+# Open the dashboard at: http://localhost:8501
+# FastAPI health check:  http://localhost:8000/api/health
+#
+# Security note: GEMINI_API_KEY (from .env) is passed ONLY to the `api` backend,
+# never to the `ui` container.
+
+services:
+  api:
+    build: .
+    image: agent-payment-guard:latest
+    container_name: agent-payment-guard-api
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - HF_HUB_OFFLINE=1
+      - TRANSFORMERS_OFFLINE=1
+    command: >
+      sh -c "
+        if [ ! -f /app/data/chroma_db/chroma.sqlite3 ]; then
+          echo 'Building local Chroma index...' && python -m src.rag;
+        fi &&
+        exec uvicorn src.api.main:app --host 0.0.0.0 --port 8000
+      "
+    ports:
+      - "8000:8000"
+    volumes:
+      # Persist fake wallet, transactions, audit log, complaints, and Chroma index on your machine.
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+    restart: unless-stopped
+
+  ui:
+    image: agent-payment-guard:latest
+    container_name: agent-payment-guard-ui
+    environment:
+      - API_BASE_URL=http://api:8000
+    command: ["streamlit", "run", "src/ui/app.py", "--server.address", "0.0.0.0", "--server.port", "8501"]
+    ports:
+      - "8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped

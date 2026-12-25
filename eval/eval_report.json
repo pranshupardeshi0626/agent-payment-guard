@@ -1,7 +1,7 @@
 {
   "total_transactions": 300,
   "dispute_transactions": 110,
-  "elapsed_seconds": 24.84,
+  "elapsed_seconds": 115.93,
   "chroma_chunks": 134,
   "overall_issue_accuracy_pct": 100.0,
   "dispute_regime_accuracy_pct": 100.0,

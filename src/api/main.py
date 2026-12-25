@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import csv
 import io
+import logging
 import re
 from datetime import date
 from typing import Any
@@ -21,7 +22,9 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel
 
 from src.agents.dispute_agent import approve_and_file_complaint, run_dispute_draft
-from src.agents.shopping_agent import handle_user_approval, run_shopping_request
+from src.agents.shopping_agent import run_shopping_request
+
+logger = logging.getLogger(__name__)
 from src.config import (
     ALLOWED_CATEGORIES,
     AMENDMENT_2026_PDF,
@@ -64,8 +67,9 @@ class ChatRequest(BaseModel):
 
 class ChatDecisionRequest(BaseModel):
     decision_id: str
-    pending_request: dict[str, Any]
     approved: bool
+    # Accepted only for backwards compatibility; ignored server-side to prevent tampering.
+    pending_request: dict[str, Any] | None = None
 
 
 class DisputeAnalyzeRequest(BaseModel):
@@ -100,12 +104,23 @@ def _extract_deadlines(retrieval: dict[str, Any]) -> list[dict[str, str]]:
         (r"four to seven working days", "Report in 4 to 7 working days for capped liability"),
         (r"10 working days", "Shadow reversal within 10 working days of notification"),
         (r"90 days", "Final resolution within 90 days of complaint receipt"),
-        (r"five calendar days", "5 calendar days timeline (reporting / shadow reversal / payout)"),
+        (
+            r"third-party breach.*five calendar days|five calendar days.*occurrence",
+            "Report within 5 calendar days of occurrence (third-party breach / 1930 portal for para 76T)",
+        ),
+        (
+            r"credit card.*five calendar days|shadow reversal.*five calendar days",
+            "Credit cards only: shadow reversal within 5 calendar days of notification (para 76R)",
+        ),
+        (
+            r"within five calendar days of receipt of the application",
+            "Small-value fraud payout within 5 calendar days of receiving claim form (para 76T(5))",
+        ),
         (r"45 calendar days", "Domestic complaint resolution within 45 calendar days"),
         (r"60 calendar days", "Cross-border complaint resolution within 60 calendar days"),
     ]
     for chunk in retrieval.get("chunks", []):
-        text = chunk.get("text", "")
+        text = " ".join(chunk.get("text", "").split())
         src = chunk.get("source_file", "")
         page = chunk.get("page", "")
         for pat, label in patterns:
@@ -130,8 +145,8 @@ def get_dashboard(as_of_date: str | None = Query(default=None)) -> dict[str, Any
     """Return summary KPIs and recent transactions for the Dashboard page."""
     ref_date = as_of_date or date.today().isoformat()
     wallet = _store.get_wallet_balance(as_of_date=ref_date)
-    all_txns = _store.get_transaction_history(limit=500)
-    audit_entries = _store.get_audit_log(limit=1000)
+    all_txns = _store.get_transaction_history(limit=0)
+    audit_entries = _store.get_audit_log(limit=0)
     complaints = _store.get_complaints()
 
     filed_txn_ids = {c.get("transaction_id") for c in complaints}
@@ -206,23 +221,24 @@ def chat_payment(body: ChatRequest) -> dict[str, Any]:
             tool_caller=call_mcp_tool,
         )
         return dict(state)
-    except Exception as exc:
-        raise HTTPException(status_code=500, detail=f"Could not process request: {exc}") from exc
+    except Exception:
+        logger.exception("Error in /api/chat")
+        raise HTTPException(status_code=500, detail="Could not process payment request.") from None
 
 
 @app.post("/api/chat/decision")
 def chat_decision(body: ChatDecisionRequest) -> dict[str, Any]:
-    """Handle Approve or Reject on a pending ASK decision."""
+    """Handle Approve or Reject using ONLY the server-saved pending ASK request."""
     try:
-        return handle_user_approval(
-            body.pending_request,
-            body.decision_id,
-            approved=body.approved,
-            tool_caller=call_mcp_tool,
-            store=_store,
-        )
-    except Exception as exc:
-        raise HTTPException(status_code=500, detail=f"Could not save decision: {exc}") from exc
+        result = _store.approve_pending_payment(body.decision_id, approved=body.approved)
+        if result.get("status") == "NOT_FOUND":
+            raise HTTPException(status_code=404, detail="Pending approval not found.")
+        return result
+    except HTTPException:
+        raise
+    except Exception:
+        logger.exception("Error in /api/chat/decision")
+        raise HTTPException(status_code=500, detail="Could not save approval decision.") from None
 
 
 @app.post("/api/disputes/analyze")
@@ -243,8 +259,9 @@ def analyze_dispute(body: DisputeAnalyzeRequest) -> dict[str, Any]:
         return payload
     except HTTPException:
         raise
-    except Exception as exc:
-        raise HTTPException(status_code=500, detail=f"Dispute analysis failed: {exc}") from exc
+    except Exception:
+        logger.exception("Error in /api/disputes/analyze")
+        raise HTTPException(status_code=500, detail="Dispute analysis failed. Please try again.") from None
 
 
 @app.post("/api/disputes/file")
@@ -263,8 +280,9 @@ def file_dispute(body: DisputeFileRequest) -> dict[str, Any]:
             edited_draft=body.draft_text,
             tool_caller=call_mcp_tool,
         )
-    except Exception as exc:
-        raise HTTPException(status_code=500, detail=f"Could not file complaint: {exc}") from exc
+    except Exception:
+        logger.exception("Error in /api/disputes/file")
+        raise HTTPException(status_code=500, detail="Could not file complaint. Please try again.") from None
 
 
 @app.get("/api/complaints")

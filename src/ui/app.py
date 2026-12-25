@@ -7,6 +7,7 @@ actions to FastAPI. All custom CSS lives in src/ui/styles.css.
 
 from __future__ import annotations
 
+import os
 import sys
 from datetime import date, timedelta
 from pathlib import Path
@@ -23,7 +24,7 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from src.ui.formatters import escape_text, format_inr, status_badge_html  # noqa: E402
 
-API_BASE_URL = "http://127.0.0.1:8000"
+API_BASE_URL = os.getenv("API_BASE_URL", "http://127.0.0.1:8000")
 STYLES_PATH = Path(__file__).resolve().parent / "styles.css"
 
 
@@ -49,8 +50,8 @@ def api_get(
         return resp.json(), None
     except httpx.ConnectError:
         return None, (
-            "Cannot reach the FastAPI backend at http://127.0.0.1:8000. "
-            "Start both services with: python run.py"
+            f"Cannot reach the FastAPI backend at {API_BASE_URL}. "
+            "Start both services with: python run.py (or docker compose up --build)."
         )
     except httpx.HTTPStatusError as exc:
         return None, f"Backend error ({exc.response.status_code}). Please try again."
@@ -70,8 +71,8 @@ def api_post(
         return resp.json(), None
     except httpx.ConnectError:
         return None, (
-            "Cannot reach the FastAPI backend at http://127.0.0.1:8000. "
-            "Start both services with: python run.py"
+            f"Cannot reach the FastAPI backend at {API_BASE_URL}. "
+            "Start both services with: python run.py (or docker compose up --build)."
         )
     except httpx.TimeoutException:
         return None, "The request took too long and timed out. Please try again."
@@ -193,17 +194,14 @@ def render_dashboard(sim_date: str) -> None:
     if spend_7d > weekly_limit:
         bar_class = "progress-fill-red"
         spend_accent = "accent-red"
-        spend_icon = "icon-red"
         spend_foot = f'<span class="kpi-foot-warn">Over limit by {format_inr(spend_7d - weekly_limit)}</span>'
     elif pct >= 80.0:
         bar_class = "progress-fill-amber"
         spend_accent = "accent-amber"
-        spend_icon = "icon-amber"
         spend_foot = f'<span class="kpi-foot-amber">{format_inr(weekly_limit - spend_7d)} remaining</span>'
     else:
         bar_class = "progress-fill-blue"
         spend_accent = "accent-blue"
-        spend_icon = "icon-blue"
         spend_foot = f'<span class="kpi-foot-ok">{format_inr(weekly_limit - spend_7d)} remaining</span>'
 
     kpi_html = (
@@ -225,7 +223,7 @@ def render_dashboard(sim_date: str) -> None:
         '<div><div class="kpi-top-row"><span class="kpi-label">Blocked Payments</span>'
         '<span class="kpi-tag tag-red">Guard</span></div>'
         f'<div class="kpi-value">{blocked_count:,}</div></div>'
-        f'<div class="kpi-foot">Guard decisions ({blocked_samples:,} in history)</div>'
+        f'<div class="kpi-foot">Live guard blocks ({blocked_samples:,} seeded in sample data)</div>'
         '</div>'
         '<div class="kpi-card"><div class="kpi-accent-bar accent-amber"></div>'
         '<div><div class="kpi-top-row"><span class="kpi-label">Open Disputes</span>'
@@ -771,6 +769,12 @@ def render_disputes() -> None:
         if not found:
             st.markdown(
                 f'<div class="notice-amber">No specific rule found: {escape_text(ret.get("message", ""))}</div>',
+                unsafe_allow_html=True,
+            )
+
+        for warn in result.get("citation_warnings") or []:
+            st.markdown(
+                f'<div class="notice-amber">Citation check warning: {escape_text(warn)}</div>',
                 unsafe_allow_html=True,
             )
 

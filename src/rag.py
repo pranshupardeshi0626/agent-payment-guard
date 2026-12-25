@@ -100,6 +100,9 @@ class LocalMiniLMEmbeddingFunction(EmbeddingFunction[Documents]):
     def name() -> str:
         return "local-all-MiniLM-L6-v2"
 
+    def get_config(self) -> dict[str, Any]:
+        return {"model_name": EMBEDDING_MODEL_NAME}
+
 
 # ---------------------------------------------------------------------------
 # PDF extraction & cleaning helpers
@@ -427,8 +430,7 @@ def chunk_amendment_2026_pdf(pdf_path: Path = AMENDMENT_2026_PDF) -> list[RuleCh
             if page_num in (1, 2, 3):
                 # Definitions & commencement clauses
                 section = "Definitions & Commencement"
-                pattern = r"^[“\"]?(4\(\d+(?:\.\d+)?[A-Z]?\)|[234])\.\s*|^[“\"]?(4\(\d+(?:\.\d+)?[A-Z]?\))\s+"
-                # Split more cleanly on explicit paragraph markers
+                # Split cleanly on explicit paragraph markers
                 matches = list(
                     re.finditer(
                         r"^(?:[“\"]?(4\(\d+(?:\.\d+)?[A-Z]?\))|([234])\.\s|\((\d+)\)\s+In paragraph 4)",
@@ -576,7 +578,7 @@ class RuleRetriever:
         *,
         chroma_dir: Path = CHROMA_DIR,
         collection_name: str = CHROMA_COLLECTION_NAME,
-        max_cosine_distance: float = 0.72,
+        max_cosine_distance: float = 0.66,
     ) -> None:
         self.chroma_dir = chroma_dir
         self.collection_name = collection_name
@@ -653,9 +655,30 @@ class RuleRetriever:
         metas = (raw.get("metadatas") or [[]])[0]
         dists = (raw.get("distances") or [[]])[0]
 
+        # Light keyword re-ranking for failed payment rails so e.g. UPI ranks #1 over Card CNP.
+        rail_keywords = {
+            "upi": ("unified payments interface", "upi"),
+            "imps": ("immediate payment system", "imps"),
+            "atm": ("automated teller machines", "atm"),
+            "ppi": ("prepaid payment instruments", "ppi"),
+            "nach": ("national automated clearing house", "nach"),
+            "aeps": ("aadhaar enabled payment system", "aeps"),
+            "apbs": ("aadhaar payment bridge system", "apbs"),
+            "card_cnp": ("card not present", "cnp"),
+            "card_pos": ("point of sale", "pos"),
+        }
+        mentioned_rails = [
+            terms for key, terms in rail_keywords.items() if key in q_low or any(t in q_low for t in terms)
+        ]
+
         hits: list[dict[str, Any]] = []
         for doc_text, meta, dist in zip(docs, metas, dists):
             if dist is not None and dist <= self.max_cosine_distance:
+                rank_score = float(dist)
+                if regime == "failed_txn" and mentioned_rails:
+                    doc_low = doc_text.lower()
+                    if any(term in doc_low for terms in mentioned_rails for term in terms):
+                        rank_score -= 0.08
                 hits.append(
                     {
                         "text": doc_text,
@@ -667,8 +690,13 @@ class RuleRetriever:
                         "section": meta["section"],
                         "regime": meta["regime"],
                         "distance": round(float(dist), 4),
+                        "_rank_score": rank_score,
                     }
                 )
+
+        hits.sort(key=lambda h: h["_rank_score"])
+        for h in hits:
+            h.pop("_rank_score", None)
 
         if not hits:
             return RetrievalResult(

@@ -1,0 +1,12 @@
+.env
+.git
+.gitignore
+.pytest_cache
+__pycache__
+*.py[cod]
+.venv
+venv
+data/chroma_db
+*.log
+*.md
+!README.md

@@ -14,10 +14,11 @@ Every single decision is appended to data/audit_log.jsonl with its exact reason(
 from __future__ import annotations
 
 import json
+import math
 import uuid
 from dataclasses import asdict, dataclass
 from datetime import date, datetime, timedelta, timezone
-from decimal import Decimal, ROUND_HALF_UP
+from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from pathlib import Path
 from typing import Any, Iterable, Literal
 
@@ -38,8 +39,16 @@ SPEND_COUNTING_STATUSES = frozenset({"completed", "pending", "failed_debited", "
 
 
 def _to_money(value: float | int | str | Decimal) -> Decimal:
-    """Convert any numeric value safely to exact 2-decimal-place Decimal (INR)."""
-    return Decimal(str(value)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    """Convert a finite numeric value safely to exact 2-decimal-place Decimal (INR)."""
+    if isinstance(value, float) and not math.isfinite(value):
+        raise ValueError("Amount must be a finite number.")
+    try:
+        dec = Decimal(str(value))
+    except InvalidOperation as exc:
+        raise ValueError("Amount is not a valid number.") from exc
+    if not dec.is_finite():
+        raise ValueError("Amount must be a finite number.")
+    return dec.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 
 
 @dataclass(frozen=True)
@@ -96,14 +105,13 @@ def compute_rolling_7d_spend(
 
 
 def is_known_payee(payee: str, explicit_flag: bool | None = None) -> bool:
-    """Determine if a payee is trusted.
+    """Determine if a payee is trusted using the server-side allowlist.
 
-    An explicit False always marks a payee unknown. Otherwise check the trusted list.
+    SECURITY: An explicit False can downgrade a payee to unknown (stricter),
+    but an explicit True NEVER bypasses the server-side KNOWN_PAYEES allowlist.
     """
     if explicit_flag is False:
         return False
-    if explicit_flag is True:
-        return True
     normalized = payee.strip().lower()
     return any(known.lower() == normalized for known in KNOWN_PAYEES)
 
@@ -126,7 +134,13 @@ class PaymentGuard:
 
         BLOCK rules are checked first and ALWAYS take priority over ASK/APPROVE.
         """
-        amount = _to_money(request.amount)
+        amount_valid = True
+        try:
+            amount = _to_money(request.amount)
+        except ValueError:
+            amount = Decimal("0.00")
+            amount_valid = False
+
         ask_limit = _to_money(ASK_THRESHOLD_INR)
         order_limit = _to_money(ORDER_BLOCK_LIMIT_INR)
         weekly_limit = _to_money(WEEKLY_BLOCK_LIMIT_INR)
@@ -144,7 +158,12 @@ class PaymentGuard:
         ask_rules: list[str] = []
 
         # --- Sanity check ---
-        if amount <= Decimal("0.00"):
+        if not amount_valid:
+            block_reasons.append(
+                f"Invalid amount {request.amount!r}: must be a finite number greater than Rs 0.00."
+            )
+            block_rules.append("INVALID_AMOUNT")
+        elif amount <= Decimal("0.00"):
             block_reasons.append(
                 f"Invalid amount Rs {amount:.2f}: payment amount must be greater than Rs 0.00."
             )
