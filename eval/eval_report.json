@@ -1,0 +1,94 @@
+{
+  "total_transactions": 300,
+  "dispute_transactions": 110,
+  "elapsed_seconds": 24.84,
+  "chroma_chunks": 134,
+  "overall_issue_accuracy_pct": 100.0,
+  "dispute_regime_accuracy_pct": 100.0,
+  "dispute_doc_citation_accuracy_pct": 100.0,
+  "duplicate_honesty_ok": 40,
+  "duplicate_honesty_total": 40,
+  "cross_regime_leaks_count": 0,
+  "invalid_citations_count": 0,
+  "complaints_filed_during_eval": 0,
+  "substantive_clause_hits": {
+    "failed_txn": {
+      "ok": 30,
+      "total": 30,
+      "pct": 100.0
+    },
+    "post_2027": {
+      "ok": 20,
+      "total": 20,
+      "pct": 100.0
+    },
+    "pre_2027": {
+      "ok": 20,
+      "total": 20,
+      "pct": 100.0
+    }
+  },
+  "by_date_half": {
+    "pre_2027": {
+      "total": 55,
+      "regime_ok": 55,
+      "doc_ok": 55
+    },
+    "post_2027": {
+      "total": 55,
+      "regime_ok": 55,
+      "doc_ok": 55
+    }
+  },
+  "per_bucket": {
+    "duplicate_charge": {
+      "total": 20,
+      "issue_acc": 100.0,
+      "issue_ok": 20,
+      "regime_ok": 20,
+      "regime_acc": 100.0,
+      "doc_ok": 20,
+      "doc_acc": 100.0
+    },
+    "duplicate_original": {
+      "total": 20,
+      "issue_acc": 100.0,
+      "issue_ok": 20,
+      "regime_ok": 20,
+      "regime_acc": 100.0,
+      "doc_ok": 20,
+      "doc_acc": 100.0
+    },
+    "failed_debited": {
+      "total": 30,
+      "issue_acc": 100.0,
+      "issue_ok": 30,
+      "regime_ok": 30,
+      "regime_acc": 100.0,
+      "doc_ok": 30,
+      "doc_acc": 100.0
+    },
+    "normal_grocery": {
+      "total": 140,
+      "issue_acc": 100.0,
+      "issue_ok": 140
+    },
+    "normal_non_grocery": {
+      "total": 50,
+      "issue_acc": 100.0,
+      "issue_ok": 50
+    },
+    "scam": {
+      "total": 40,
+      "issue_acc": 100.0,
+      "issue_ok": 40,
+      "regime_ok": 40,
+      "regime_acc": 100.0,
+      "doc_ok": 40,
+      "doc_acc": 100.0
+    }
+  },
+  "failures": [],
+  "failure_count": 0,
+  "cross_regime_leaks": []
+}

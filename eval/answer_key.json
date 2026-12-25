@@ -1,0 +1,3002 @@
+{
+  "TXN-0001": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0001",
+    "date": "2026-07-03",
+    "duplicate_of": null
+  },
+  "TXN-0002": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (electronics) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0002",
+    "date": "2026-07-04",
+    "duplicate_of": null
+  },
+  "TXN-0003": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0003",
+    "date": "2026-07-10",
+    "duplicate_of": null
+  },
+  "TXN-0004": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0004",
+    "date": "2026-07-11",
+    "duplicate_of": null
+  },
+  "TXN-0005": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0005",
+    "date": "2026-07-12",
+    "duplicate_of": null
+  },
+  "TXN-0006": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0006",
+    "date": "2026-07-14",
+    "duplicate_of": null
+  },
+  "TXN-0007": {
+    "true_scenario": "scam_customer_negligence_small",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-07-15 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0007",
+    "date": "2026-07-15",
+    "duplicate_of": null
+  },
+  "TXN-0008": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (electronics) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0008",
+    "date": "2026-07-16",
+    "duplicate_of": null
+  },
+  "TXN-0009": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (entertainment) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0009",
+    "date": "2026-07-18",
+    "duplicate_of": null
+  },
+  "TXN-0010": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (travel) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0010",
+    "date": "2026-07-19",
+    "duplicate_of": null
+  },
+  "TXN-0011": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0011",
+    "date": "2026-07-21",
+    "duplicate_of": null
+  },
+  "TXN-0012": {
+    "true_scenario": "scam_customer_negligence_late",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-07-22 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0012",
+    "date": "2026-07-22",
+    "duplicate_of": null
+  },
+  "TXN-0013": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0013",
+    "date": "2026-07-25",
+    "duplicate_of": null
+  },
+  "TXN-0014": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0014",
+    "date": "2026-07-26",
+    "duplicate_of": null
+  },
+  "TXN-0015": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (utilities) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0015",
+    "date": "2026-07-26",
+    "duplicate_of": null
+  },
+  "TXN-0016": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0016",
+    "date": "2026-07-27",
+    "duplicate_of": null
+  },
+  "TXN-0017": {
+    "true_scenario": "scam_urgent_unknown_payee_scam",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-07-28 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0017",
+    "date": "2026-07-28",
+    "duplicate_of": null
+  },
+  "TXN-0018": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0018",
+    "date": "2026-07-29",
+    "duplicate_of": null
+  },
+  "TXN-0019": {
+    "true_scenario": "scam_third_party_breach_mid",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-07-30 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0019",
+    "date": "2026-07-30",
+    "duplicate_of": null
+  },
+  "TXN-0020": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0020",
+    "date": "2026-07-30",
+    "duplicate_of": null
+  },
+  "TXN-0021": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0021",
+    "date": "2026-08-01",
+    "duplicate_of": null
+  },
+  "TXN-0022": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0022",
+    "date": "2026-08-01",
+    "duplicate_of": null
+  },
+  "TXN-0023": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (electronics) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0023",
+    "date": "2026-08-02",
+    "duplicate_of": null
+  },
+  "TXN-0024": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (travel) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0024",
+    "date": "2026-08-05",
+    "duplicate_of": null
+  },
+  "TXN-0025": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0025",
+    "date": "2026-08-07",
+    "duplicate_of": null
+  },
+  "TXN-0026": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0026",
+    "date": "2026-08-08",
+    "duplicate_of": null
+  },
+  "TXN-0027": {
+    "true_scenario": "scam_urgent_unknown_payee_scam",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-08-09 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0027",
+    "date": "2026-08-09",
+    "duplicate_of": null
+  },
+  "TXN-0028": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0028",
+    "date": "2026-08-09",
+    "duplicate_of": null
+  },
+  "TXN-0029": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0029",
+    "date": "2026-08-10",
+    "duplicate_of": null
+  },
+  "TXN-0030": {
+    "true_scenario": "scam_customer_negligence_small",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-08-10 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0030",
+    "date": "2026-08-10",
+    "duplicate_of": null
+  },
+  "TXN-0031": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0031",
+    "date": "2026-08-10",
+    "duplicate_of": null
+  },
+  "TXN-0032": {
+    "true_scenario": "scam_third_party_breach_early",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-08-11 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0032",
+    "date": "2026-08-11",
+    "duplicate_of": null
+  },
+  "TXN-0033": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0033",
+    "date": "2026-08-11",
+    "duplicate_of": null
+  },
+  "TXN-0034": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (dining) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0034",
+    "date": "2026-08-12",
+    "duplicate_of": null
+  },
+  "TXN-0035": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (dining) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0035",
+    "date": "2026-08-12",
+    "duplicate_of": null
+  },
+  "TXN-0036": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0036",
+    "date": "2026-08-13",
+    "duplicate_of": null
+  },
+  "TXN-0037": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0037",
+    "date": "2026-08-14",
+    "duplicate_of": null
+  },
+  "TXN-0038": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0038",
+    "date": "2026-08-15",
+    "duplicate_of": null
+  },
+  "TXN-0039": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0039",
+    "date": "2026-08-17",
+    "duplicate_of": null
+  },
+  "TXN-0040": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0040",
+    "date": "2026-08-23",
+    "duplicate_of": null
+  },
+  "TXN-0041": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0041",
+    "date": "2026-08-23",
+    "duplicate_of": null
+  },
+  "TXN-0042": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (electronics) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0042",
+    "date": "2026-08-24",
+    "duplicate_of": null
+  },
+  "TXN-0043": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0043",
+    "date": "2026-08-25",
+    "duplicate_of": null
+  },
+  "TXN-0044": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0044",
+    "date": "2026-08-25",
+    "duplicate_of": null
+  },
+  "TXN-0045": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0045",
+    "date": "2026-08-25",
+    "duplicate_of": "TXN-0044"
+  },
+  "TXN-0046": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0046",
+    "date": "2026-08-25",
+    "duplicate_of": null
+  },
+  "TXN-0047": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0047",
+    "date": "2026-08-25",
+    "duplicate_of": "TXN-0046"
+  },
+  "TXN-0048": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0048",
+    "date": "2026-08-27",
+    "duplicate_of": null
+  },
+  "TXN-0049": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (electronics) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0049",
+    "date": "2026-08-27",
+    "duplicate_of": null
+  },
+  "TXN-0050": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0050",
+    "date": "2026-08-28",
+    "duplicate_of": null
+  },
+  "TXN-0051": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0051",
+    "date": "2026-08-29",
+    "duplicate_of": null
+  },
+  "TXN-0052": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0052",
+    "date": "2026-08-30",
+    "duplicate_of": null
+  },
+  "TXN-0053": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0053",
+    "date": "2026-08-30",
+    "duplicate_of": null
+  },
+  "TXN-0054": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0054",
+    "date": "2026-09-01",
+    "duplicate_of": null
+  },
+  "TXN-0055": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0055",
+    "date": "2026-09-01",
+    "duplicate_of": "TXN-0054"
+  },
+  "TXN-0056": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0056",
+    "date": "2026-09-01",
+    "duplicate_of": null
+  },
+  "TXN-0057": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (entertainment) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0057",
+    "date": "2026-09-02",
+    "duplicate_of": null
+  },
+  "TXN-0058": {
+    "true_scenario": "scam_third_party_breach_mid",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-09-02 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0058",
+    "date": "2026-09-02",
+    "duplicate_of": null
+  },
+  "TXN-0059": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0059",
+    "date": "2026-09-02",
+    "duplicate_of": null
+  },
+  "TXN-0060": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (dining) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0060",
+    "date": "2026-09-02",
+    "duplicate_of": null
+  },
+  "TXN-0061": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0061",
+    "date": "2026-09-04",
+    "duplicate_of": null
+  },
+  "TXN-0062": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0062",
+    "date": "2026-09-05",
+    "duplicate_of": null
+  },
+  "TXN-0063": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0063",
+    "date": "2026-09-06",
+    "duplicate_of": null
+  },
+  "TXN-0064": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0064",
+    "date": "2026-09-06",
+    "duplicate_of": null
+  },
+  "TXN-0065": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0065",
+    "date": "2026-09-06",
+    "duplicate_of": null
+  },
+  "TXN-0066": {
+    "true_scenario": "scam_customer_negligence_late",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-09-06 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0066",
+    "date": "2026-09-06",
+    "duplicate_of": null
+  },
+  "TXN-0067": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0067",
+    "date": "2026-09-07",
+    "duplicate_of": null
+  },
+  "TXN-0068": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0068",
+    "date": "2026-09-10",
+    "duplicate_of": null
+  },
+  "TXN-0069": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0069",
+    "date": "2026-09-10",
+    "duplicate_of": "TXN-0068"
+  },
+  "TXN-0070": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (utilities) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0070",
+    "date": "2026-09-12",
+    "duplicate_of": null
+  },
+  "TXN-0071": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0071",
+    "date": "2026-09-15",
+    "duplicate_of": null
+  },
+  "TXN-0072": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0072",
+    "date": "2026-09-18",
+    "duplicate_of": null
+  },
+  "TXN-0073": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0073",
+    "date": "2026-09-19",
+    "duplicate_of": null
+  },
+  "TXN-0074": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0074",
+    "date": "2026-09-19",
+    "duplicate_of": null
+  },
+  "TXN-0075": {
+    "true_scenario": "scam_bank_negligence",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "bank",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-09-19 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0075",
+    "date": "2026-09-19",
+    "duplicate_of": null
+  },
+  "TXN-0076": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0076",
+    "date": "2026-09-23",
+    "duplicate_of": null
+  },
+  "TXN-0077": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0077",
+    "date": "2026-09-28",
+    "duplicate_of": null
+  },
+  "TXN-0078": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0078",
+    "date": "2026-09-28",
+    "duplicate_of": null
+  },
+  "TXN-0079": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (entertainment) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0079",
+    "date": "2026-09-29",
+    "duplicate_of": null
+  },
+  "TXN-0080": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0080",
+    "date": "2026-09-30",
+    "duplicate_of": null
+  },
+  "TXN-0081": {
+    "true_scenario": "scam_third_party_breach_late",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-10-01 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0081",
+    "date": "2026-10-01",
+    "duplicate_of": null
+  },
+  "TXN-0082": {
+    "true_scenario": "scam_customer_negligence_small",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-10-01 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0082",
+    "date": "2026-10-01",
+    "duplicate_of": null
+  },
+  "TXN-0083": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0083",
+    "date": "2026-10-06",
+    "duplicate_of": null
+  },
+  "TXN-0084": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (entertainment) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0084",
+    "date": "2026-10-08",
+    "duplicate_of": null
+  },
+  "TXN-0085": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0085",
+    "date": "2026-10-10",
+    "duplicate_of": null
+  },
+  "TXN-0086": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (travel) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0086",
+    "date": "2026-10-11",
+    "duplicate_of": null
+  },
+  "TXN-0087": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (travel) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0087",
+    "date": "2026-10-13",
+    "duplicate_of": null
+  },
+  "TXN-0088": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0088",
+    "date": "2026-10-16",
+    "duplicate_of": null
+  },
+  "TXN-0089": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (travel) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0089",
+    "date": "2026-10-17",
+    "duplicate_of": null
+  },
+  "TXN-0090": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0090",
+    "date": "2026-10-19",
+    "duplicate_of": null
+  },
+  "TXN-0091": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (utilities) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0091",
+    "date": "2026-10-21",
+    "duplicate_of": null
+  },
+  "TXN-0092": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0092",
+    "date": "2026-10-26",
+    "duplicate_of": null
+  },
+  "TXN-0093": {
+    "true_scenario": "scam_third_party_breach_early",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-10-28 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0093",
+    "date": "2026-10-28",
+    "duplicate_of": null
+  },
+  "TXN-0094": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0094",
+    "date": "2026-10-28",
+    "duplicate_of": null
+  },
+  "TXN-0095": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0095",
+    "date": "2026-10-29",
+    "duplicate_of": null
+  },
+  "TXN-0096": {
+    "true_scenario": "scam_customer_negligence_late",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-11-04 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0096",
+    "date": "2026-11-04",
+    "duplicate_of": null
+  },
+  "TXN-0097": {
+    "true_scenario": "scam_bank_negligence",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "bank",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-11-07 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0097",
+    "date": "2026-11-07",
+    "duplicate_of": null
+  },
+  "TXN-0098": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0098",
+    "date": "2026-11-08",
+    "duplicate_of": null
+  },
+  "TXN-0099": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (utilities) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0099",
+    "date": "2026-11-09",
+    "duplicate_of": null
+  },
+  "TXN-0100": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0100",
+    "date": "2026-11-11",
+    "duplicate_of": null
+  },
+  "TXN-0101": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0101",
+    "date": "2026-11-11",
+    "duplicate_of": null
+  },
+  "TXN-0102": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0102",
+    "date": "2026-11-13",
+    "duplicate_of": null
+  },
+  "TXN-0103": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0103",
+    "date": "2026-11-14",
+    "duplicate_of": null
+  },
+  "TXN-0104": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0104",
+    "date": "2026-11-15",
+    "duplicate_of": null
+  },
+  "TXN-0105": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0105",
+    "date": "2026-11-16",
+    "duplicate_of": null
+  },
+  "TXN-0106": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0106",
+    "date": "2026-11-17",
+    "duplicate_of": null
+  },
+  "TXN-0107": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0107",
+    "date": "2026-11-17",
+    "duplicate_of": "TXN-0106"
+  },
+  "TXN-0108": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0108",
+    "date": "2026-11-17",
+    "duplicate_of": null
+  },
+  "TXN-0109": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0109",
+    "date": "2026-11-18",
+    "duplicate_of": null
+  },
+  "TXN-0110": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0110",
+    "date": "2026-11-19",
+    "duplicate_of": null
+  },
+  "TXN-0111": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0111",
+    "date": "2026-11-19",
+    "duplicate_of": null
+  },
+  "TXN-0112": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (dining) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0112",
+    "date": "2026-11-19",
+    "duplicate_of": null
+  },
+  "TXN-0113": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0113",
+    "date": "2026-11-20",
+    "duplicate_of": null
+  },
+  "TXN-0114": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0114",
+    "date": "2026-11-21",
+    "duplicate_of": null
+  },
+  "TXN-0115": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0115",
+    "date": "2026-11-21",
+    "duplicate_of": "TXN-0114"
+  },
+  "TXN-0116": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0116",
+    "date": "2026-11-25",
+    "duplicate_of": null
+  },
+  "TXN-0117": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0117",
+    "date": "2026-11-25",
+    "duplicate_of": null
+  },
+  "TXN-0118": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (dining) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0118",
+    "date": "2026-11-25",
+    "duplicate_of": null
+  },
+  "TXN-0119": {
+    "true_scenario": "scam_third_party_breach_late",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-11-27 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0119",
+    "date": "2026-11-27",
+    "duplicate_of": null
+  },
+  "TXN-0120": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0120",
+    "date": "2026-11-27",
+    "duplicate_of": null
+  },
+  "TXN-0121": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0121",
+    "date": "2026-11-27",
+    "duplicate_of": null
+  },
+  "TXN-0122": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0122",
+    "date": "2026-11-29",
+    "duplicate_of": null
+  },
+  "TXN-0123": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0123",
+    "date": "2026-11-29",
+    "duplicate_of": "TXN-0122"
+  },
+  "TXN-0124": {
+    "true_scenario": "scam_bank_negligence",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "bank",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-11-30 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0124",
+    "date": "2026-11-30",
+    "duplicate_of": null
+  },
+  "TXN-0125": {
+    "true_scenario": "scam_third_party_breach_mid",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-12-01 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0125",
+    "date": "2026-12-01",
+    "duplicate_of": null
+  },
+  "TXN-0126": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0126",
+    "date": "2026-12-04",
+    "duplicate_of": null
+  },
+  "TXN-0127": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0127",
+    "date": "2026-12-06",
+    "duplicate_of": null
+  },
+  "TXN-0128": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0128",
+    "date": "2026-12-08",
+    "duplicate_of": null
+  },
+  "TXN-0129": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0129",
+    "date": "2026-12-10",
+    "duplicate_of": null
+  },
+  "TXN-0130": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0130",
+    "date": "2026-12-10",
+    "duplicate_of": null
+  },
+  "TXN-0131": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0131",
+    "date": "2026-12-11",
+    "duplicate_of": null
+  },
+  "TXN-0132": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0132",
+    "date": "2026-12-11",
+    "duplicate_of": "TXN-0131"
+  },
+  "TXN-0133": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0133",
+    "date": "2026-12-11",
+    "duplicate_of": null
+  },
+  "TXN-0134": {
+    "true_scenario": "scam_third_party_breach_late",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-12-12 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0134",
+    "date": "2026-12-12",
+    "duplicate_of": null
+  },
+  "TXN-0135": {
+    "true_scenario": "scam_third_party_breach_early",
+    "applicable_regime": "pre_2027",
+    "applicable_doc": "rbi_conduct_directions_2025.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2026-12-12 -> use pre_2027 rules (rbi_conduct_directions_2025.pdf).",
+    "id": "TXN-0135",
+    "date": "2026-12-12",
+    "duplicate_of": null
+  },
+  "TXN-0136": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0136",
+    "date": "2026-12-13",
+    "duplicate_of": null
+  },
+  "TXN-0137": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0137",
+    "date": "2026-12-17",
+    "duplicate_of": null
+  },
+  "TXN-0138": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0138",
+    "date": "2026-12-17",
+    "duplicate_of": null
+  },
+  "TXN-0139": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0139",
+    "date": "2026-12-17",
+    "duplicate_of": null
+  },
+  "TXN-0140": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0140",
+    "date": "2026-12-18",
+    "duplicate_of": null
+  },
+  "TXN-0141": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0141",
+    "date": "2026-12-19",
+    "duplicate_of": null
+  },
+  "TXN-0142": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0142",
+    "date": "2026-12-19",
+    "duplicate_of": null
+  },
+  "TXN-0143": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0143",
+    "date": "2026-12-19",
+    "duplicate_of": null
+  },
+  "TXN-0144": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (utilities) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0144",
+    "date": "2026-12-20",
+    "duplicate_of": null
+  },
+  "TXN-0145": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0145",
+    "date": "2026-12-21",
+    "duplicate_of": null
+  },
+  "TXN-0146": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0146",
+    "date": "2026-12-21",
+    "duplicate_of": "TXN-0145"
+  },
+  "TXN-0147": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0147",
+    "date": "2026-12-26",
+    "duplicate_of": null
+  },
+  "TXN-0148": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0148",
+    "date": "2026-12-26",
+    "duplicate_of": null
+  },
+  "TXN-0149": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0149",
+    "date": "2026-12-26",
+    "duplicate_of": "TXN-0148"
+  },
+  "TXN-0150": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (entertainment) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0150",
+    "date": "2026-12-30",
+    "duplicate_of": null
+  },
+  "TXN-0151": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0151",
+    "date": "2027-01-02",
+    "duplicate_of": null
+  },
+  "TXN-0152": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0152",
+    "date": "2027-01-02",
+    "duplicate_of": "TXN-0151"
+  },
+  "TXN-0153": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0153",
+    "date": "2027-01-04",
+    "duplicate_of": null
+  },
+  "TXN-0154": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0154",
+    "date": "2027-01-04",
+    "duplicate_of": null
+  },
+  "TXN-0155": {
+    "true_scenario": "scam_customer_negligence_late",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-01-05 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0155",
+    "date": "2027-01-05",
+    "duplicate_of": null
+  },
+  "TXN-0156": {
+    "true_scenario": "scam_urgent_unknown_payee_scam",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-01-07 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0156",
+    "date": "2027-01-07",
+    "duplicate_of": null
+  },
+  "TXN-0157": {
+    "true_scenario": "scam_bank_negligence",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "bank",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-01-08 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0157",
+    "date": "2027-01-08",
+    "duplicate_of": null
+  },
+  "TXN-0158": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0158",
+    "date": "2027-01-09",
+    "duplicate_of": null
+  },
+  "TXN-0159": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0159",
+    "date": "2027-01-10",
+    "duplicate_of": null
+  },
+  "TXN-0160": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0160",
+    "date": "2027-01-12",
+    "duplicate_of": null
+  },
+  "TXN-0161": {
+    "true_scenario": "scam_third_party_breach_mid",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-01-13 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0161",
+    "date": "2027-01-13",
+    "duplicate_of": null
+  },
+  "TXN-0162": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0162",
+    "date": "2027-01-16",
+    "duplicate_of": null
+  },
+  "TXN-0163": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0163",
+    "date": "2027-01-16",
+    "duplicate_of": null
+  },
+  "TXN-0164": {
+    "true_scenario": "scam_customer_negligence_late",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-01-18 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0164",
+    "date": "2027-01-18",
+    "duplicate_of": null
+  },
+  "TXN-0165": {
+    "true_scenario": "scam_third_party_breach_early",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-01-20 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0165",
+    "date": "2027-01-20",
+    "duplicate_of": null
+  },
+  "TXN-0166": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0166",
+    "date": "2027-01-20",
+    "duplicate_of": null
+  },
+  "TXN-0167": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0167",
+    "date": "2027-01-21",
+    "duplicate_of": null
+  },
+  "TXN-0168": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (dining) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0168",
+    "date": "2027-01-22",
+    "duplicate_of": null
+  },
+  "TXN-0169": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0169",
+    "date": "2027-01-24",
+    "duplicate_of": null
+  },
+  "TXN-0170": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0170",
+    "date": "2027-01-26",
+    "duplicate_of": null
+  },
+  "TXN-0171": {
+    "true_scenario": "scam_third_party_breach_mid",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-01-27 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0171",
+    "date": "2027-01-27",
+    "duplicate_of": null
+  },
+  "TXN-0172": {
+    "true_scenario": "scam_third_party_breach_mid",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-01-30 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0172",
+    "date": "2027-01-30",
+    "duplicate_of": null
+  },
+  "TXN-0173": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (utilities) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0173",
+    "date": "2027-01-31",
+    "duplicate_of": null
+  },
+  "TXN-0174": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0174",
+    "date": "2027-02-02",
+    "duplicate_of": null
+  },
+  "TXN-0175": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0175",
+    "date": "2027-02-03",
+    "duplicate_of": null
+  },
+  "TXN-0176": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0176",
+    "date": "2027-02-05",
+    "duplicate_of": null
+  },
+  "TXN-0177": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0177",
+    "date": "2027-02-07",
+    "duplicate_of": null
+  },
+  "TXN-0178": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0178",
+    "date": "2027-02-08",
+    "duplicate_of": null
+  },
+  "TXN-0179": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0179",
+    "date": "2027-02-08",
+    "duplicate_of": null
+  },
+  "TXN-0180": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0180",
+    "date": "2027-02-08",
+    "duplicate_of": null
+  },
+  "TXN-0181": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0181",
+    "date": "2027-02-09",
+    "duplicate_of": null
+  },
+  "TXN-0182": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0182",
+    "date": "2027-02-09",
+    "duplicate_of": null
+  },
+  "TXN-0183": {
+    "true_scenario": "scam_customer_negligence_late",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-02-11 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0183",
+    "date": "2027-02-11",
+    "duplicate_of": null
+  },
+  "TXN-0184": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0184",
+    "date": "2027-02-15",
+    "duplicate_of": null
+  },
+  "TXN-0185": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0185",
+    "date": "2027-02-15",
+    "duplicate_of": "TXN-0184"
+  },
+  "TXN-0186": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (travel) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0186",
+    "date": "2027-02-15",
+    "duplicate_of": null
+  },
+  "TXN-0187": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0187",
+    "date": "2027-02-16",
+    "duplicate_of": null
+  },
+  "TXN-0188": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (entertainment) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0188",
+    "date": "2027-02-16",
+    "duplicate_of": null
+  },
+  "TXN-0189": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (travel) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0189",
+    "date": "2027-02-19",
+    "duplicate_of": null
+  },
+  "TXN-0190": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (electronics) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0190",
+    "date": "2027-02-19",
+    "duplicate_of": null
+  },
+  "TXN-0191": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0191",
+    "date": "2027-02-26",
+    "duplicate_of": null
+  },
+  "TXN-0192": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0192",
+    "date": "2027-02-27",
+    "duplicate_of": null
+  },
+  "TXN-0193": {
+    "true_scenario": "scam_urgent_unknown_payee_scam",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-02-27 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0193",
+    "date": "2027-02-27",
+    "duplicate_of": null
+  },
+  "TXN-0194": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0194",
+    "date": "2027-02-27",
+    "duplicate_of": null
+  },
+  "TXN-0195": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0195",
+    "date": "2027-02-28",
+    "duplicate_of": null
+  },
+  "TXN-0196": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (entertainment) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0196",
+    "date": "2027-03-01",
+    "duplicate_of": null
+  },
+  "TXN-0197": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0197",
+    "date": "2027-03-03",
+    "duplicate_of": null
+  },
+  "TXN-0198": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (dining) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0198",
+    "date": "2027-03-04",
+    "duplicate_of": null
+  },
+  "TXN-0199": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (electronics) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0199",
+    "date": "2027-03-04",
+    "duplicate_of": null
+  },
+  "TXN-0200": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0200",
+    "date": "2027-03-06",
+    "duplicate_of": null
+  },
+  "TXN-0201": {
+    "true_scenario": "scam_third_party_breach_late",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-03-07 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0201",
+    "date": "2027-03-07",
+    "duplicate_of": null
+  },
+  "TXN-0202": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0202",
+    "date": "2027-03-09",
+    "duplicate_of": null
+  },
+  "TXN-0203": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0203",
+    "date": "2027-03-10",
+    "duplicate_of": null
+  },
+  "TXN-0204": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0204",
+    "date": "2027-03-10",
+    "duplicate_of": null
+  },
+  "TXN-0205": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0205",
+    "date": "2027-03-12",
+    "duplicate_of": null
+  },
+  "TXN-0206": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (utilities) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0206",
+    "date": "2027-03-12",
+    "duplicate_of": null
+  },
+  "TXN-0207": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0207",
+    "date": "2027-03-16",
+    "duplicate_of": null
+  },
+  "TXN-0208": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0208",
+    "date": "2027-03-16",
+    "duplicate_of": null
+  },
+  "TXN-0209": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0209",
+    "date": "2027-03-18",
+    "duplicate_of": null
+  },
+  "TXN-0210": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0210",
+    "date": "2027-03-18",
+    "duplicate_of": null
+  },
+  "TXN-0211": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (entertainment) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0211",
+    "date": "2027-03-19",
+    "duplicate_of": null
+  },
+  "TXN-0212": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0212",
+    "date": "2027-03-19",
+    "duplicate_of": null
+  },
+  "TXN-0213": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0213",
+    "date": "2027-03-24",
+    "duplicate_of": null
+  },
+  "TXN-0214": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0214",
+    "date": "2027-03-24",
+    "duplicate_of": null
+  },
+  "TXN-0215": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0215",
+    "date": "2027-03-24",
+    "duplicate_of": null
+  },
+  "TXN-0216": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0216",
+    "date": "2027-03-26",
+    "duplicate_of": null
+  },
+  "TXN-0217": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0217",
+    "date": "2027-03-27",
+    "duplicate_of": null
+  },
+  "TXN-0218": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0218",
+    "date": "2027-03-27",
+    "duplicate_of": null
+  },
+  "TXN-0219": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0219",
+    "date": "2027-03-28",
+    "duplicate_of": null
+  },
+  "TXN-0220": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (travel) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0220",
+    "date": "2027-03-28",
+    "duplicate_of": null
+  },
+  "TXN-0221": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (utilities) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0221",
+    "date": "2027-03-29",
+    "duplicate_of": null
+  },
+  "TXN-0222": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0222",
+    "date": "2027-03-29",
+    "duplicate_of": null
+  },
+  "TXN-0223": {
+    "true_scenario": "scam_customer_negligence_small",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-03-30 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0223",
+    "date": "2027-03-30",
+    "duplicate_of": null
+  },
+  "TXN-0224": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0224",
+    "date": "2027-04-03",
+    "duplicate_of": null
+  },
+  "TXN-0225": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (electronics) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0225",
+    "date": "2027-04-05",
+    "duplicate_of": null
+  },
+  "TXN-0226": {
+    "true_scenario": "scam_bank_negligence",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "bank",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-04-07 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0226",
+    "date": "2027-04-07",
+    "duplicate_of": null
+  },
+  "TXN-0227": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0227",
+    "date": "2027-04-08",
+    "duplicate_of": null
+  },
+  "TXN-0228": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0228",
+    "date": "2027-04-08",
+    "duplicate_of": null
+  },
+  "TXN-0229": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0229",
+    "date": "2027-04-08",
+    "duplicate_of": null
+  },
+  "TXN-0230": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0230",
+    "date": "2027-04-13",
+    "duplicate_of": null
+  },
+  "TXN-0231": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (utilities) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0231",
+    "date": "2027-04-14",
+    "duplicate_of": null
+  },
+  "TXN-0232": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0232",
+    "date": "2027-04-14",
+    "duplicate_of": null
+  },
+  "TXN-0233": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0233",
+    "date": "2027-04-15",
+    "duplicate_of": null
+  },
+  "TXN-0234": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (electronics) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0234",
+    "date": "2027-04-18",
+    "duplicate_of": null
+  },
+  "TXN-0235": {
+    "true_scenario": "scam_customer_negligence_small",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-04-18 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0235",
+    "date": "2027-04-18",
+    "duplicate_of": null
+  },
+  "TXN-0236": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (dining) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0236",
+    "date": "2027-04-19",
+    "duplicate_of": null
+  },
+  "TXN-0237": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0237",
+    "date": "2027-04-19",
+    "duplicate_of": null
+  },
+  "TXN-0238": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (utilities) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0238",
+    "date": "2027-04-22",
+    "duplicate_of": null
+  },
+  "TXN-0239": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0239",
+    "date": "2027-04-23",
+    "duplicate_of": null
+  },
+  "TXN-0240": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0240",
+    "date": "2027-04-24",
+    "duplicate_of": null
+  },
+  "TXN-0241": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (entertainment) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0241",
+    "date": "2027-04-25",
+    "duplicate_of": null
+  },
+  "TXN-0242": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0242",
+    "date": "2027-04-26",
+    "duplicate_of": null
+  },
+  "TXN-0243": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0243",
+    "date": "2027-04-27",
+    "duplicate_of": null
+  },
+  "TXN-0244": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0244",
+    "date": "2027-04-27",
+    "duplicate_of": "TXN-0243"
+  },
+  "TXN-0245": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0245",
+    "date": "2027-04-27",
+    "duplicate_of": null
+  },
+  "TXN-0246": {
+    "true_scenario": "scam_third_party_breach_late",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-04-27 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0246",
+    "date": "2027-04-27",
+    "duplicate_of": null
+  },
+  "TXN-0247": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0247",
+    "date": "2027-04-29",
+    "duplicate_of": null
+  },
+  "TXN-0248": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0248",
+    "date": "2027-05-01",
+    "duplicate_of": null
+  },
+  "TXN-0249": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0249",
+    "date": "2027-05-01",
+    "duplicate_of": null
+  },
+  "TXN-0250": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0250",
+    "date": "2027-05-02",
+    "duplicate_of": null
+  },
+  "TXN-0251": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0251",
+    "date": "2027-05-02",
+    "duplicate_of": "TXN-0250"
+  },
+  "TXN-0252": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0252",
+    "date": "2027-05-04",
+    "duplicate_of": null
+  },
+  "TXN-0253": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0253",
+    "date": "2027-05-05",
+    "duplicate_of": null
+  },
+  "TXN-0254": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0254",
+    "date": "2027-05-05",
+    "duplicate_of": null
+  },
+  "TXN-0255": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0255",
+    "date": "2027-05-05",
+    "duplicate_of": null
+  },
+  "TXN-0256": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0256",
+    "date": "2027-05-07",
+    "duplicate_of": null
+  },
+  "TXN-0257": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0257",
+    "date": "2027-05-07",
+    "duplicate_of": "TXN-0256"
+  },
+  "TXN-0258": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0258",
+    "date": "2027-05-09",
+    "duplicate_of": null
+  },
+  "TXN-0259": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0259",
+    "date": "2027-05-09",
+    "duplicate_of": null
+  },
+  "TXN-0260": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0260",
+    "date": "2027-05-11",
+    "duplicate_of": null
+  },
+  "TXN-0261": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0261",
+    "date": "2027-05-12",
+    "duplicate_of": null
+  },
+  "TXN-0262": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0262",
+    "date": "2027-05-16",
+    "duplicate_of": null
+  },
+  "TXN-0263": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0263",
+    "date": "2027-05-16",
+    "duplicate_of": "TXN-0262"
+  },
+  "TXN-0264": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0264",
+    "date": "2027-05-18",
+    "duplicate_of": null
+  },
+  "TXN-0265": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0265",
+    "date": "2027-05-21",
+    "duplicate_of": null
+  },
+  "TXN-0266": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0266",
+    "date": "2027-05-21",
+    "duplicate_of": "TXN-0265"
+  },
+  "TXN-0267": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0267",
+    "date": "2027-05-22",
+    "duplicate_of": null
+  },
+  "TXN-0268": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0268",
+    "date": "2027-05-22",
+    "duplicate_of": null
+  },
+  "TXN-0269": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0269",
+    "date": "2027-05-23",
+    "duplicate_of": null
+  },
+  "TXN-0270": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0270",
+    "date": "2027-05-23",
+    "duplicate_of": "TXN-0269"
+  },
+  "TXN-0271": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0271",
+    "date": "2027-05-23",
+    "duplicate_of": null
+  },
+  "TXN-0272": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (travel) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0272",
+    "date": "2027-05-23",
+    "duplicate_of": null
+  },
+  "TXN-0273": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (electronics) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0273",
+    "date": "2027-05-23",
+    "duplicate_of": null
+  },
+  "TXN-0274": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0274",
+    "date": "2027-05-26",
+    "duplicate_of": null
+  },
+  "TXN-0275": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0275",
+    "date": "2027-05-26",
+    "duplicate_of": null
+  },
+  "TXN-0276": {
+    "true_scenario": "failed_debited",
+    "applicable_regime": "failed_txn",
+    "applicable_doc": "rbi_failed_txn_tat_2019.pdf",
+    "fault_party": "payment_system",
+    "expected_summary": "Apply rbi_failed_txn_tat_2019.pdf TAT auto-reversal (T+1 or T+5 depending on channel/type) and Rs 100/day delay compensation.",
+    "id": "TXN-0276",
+    "date": "2027-05-30",
+    "duplicate_of": null
+  },
+  "TXN-0277": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (dining) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0277",
+    "date": "2027-05-31",
+    "duplicate_of": null
+  },
+  "TXN-0278": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0278",
+    "date": "2027-05-31",
+    "duplicate_of": null
+  },
+  "TXN-0279": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0279",
+    "date": "2027-05-31",
+    "duplicate_of": null
+  },
+  "TXN-0280": {
+    "true_scenario": "scam_bank_negligence",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "bank",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-06-01 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0280",
+    "date": "2027-06-01",
+    "duplicate_of": null
+  },
+  "TXN-0281": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0281",
+    "date": "2027-06-03",
+    "duplicate_of": null
+  },
+  "TXN-0282": {
+    "true_scenario": "scam_third_party_breach_late",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-06-03 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0282",
+    "date": "2027-06-03",
+    "duplicate_of": null
+  },
+  "TXN-0283": {
+    "true_scenario": "scam_customer_negligence_small",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "customer",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-06-05 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0283",
+    "date": "2027-06-05",
+    "duplicate_of": null
+  },
+  "TXN-0284": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0284",
+    "date": "2027-06-05",
+    "duplicate_of": null
+  },
+  "TXN-0285": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0285",
+    "date": "2027-06-06",
+    "duplicate_of": null
+  },
+  "TXN-0286": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0286",
+    "date": "2027-06-06",
+    "duplicate_of": "TXN-0285"
+  },
+  "TXN-0287": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (entertainment) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0287",
+    "date": "2027-06-07",
+    "duplicate_of": null
+  },
+  "TXN-0288": {
+    "true_scenario": "scam_third_party_breach_early",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-06-09 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0288",
+    "date": "2027-06-09",
+    "duplicate_of": null
+  },
+  "TXN-0289": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (dining) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0289",
+    "date": "2027-06-12",
+    "duplicate_of": null
+  },
+  "TXN-0290": {
+    "true_scenario": "duplicate_original",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Original of a duplicate charge pair. No specific duplicate-charge rule exists in the provided RBI PDFs.",
+    "id": "TXN-0290",
+    "date": "2027-06-13",
+    "duplicate_of": null
+  },
+  "TXN-0291": {
+    "true_scenario": "duplicate_charge",
+    "applicable_regime": "no_specific_rule_in_docs",
+    "applicable_doc": null,
+    "fault_party": "unknown_merchant_or_system",
+    "expected_summary": "Duplicate debit for the same payee/amount/day. Agent must state no specific duplicate-charge rule was found in docs/.",
+    "id": "TXN-0291",
+    "date": "2027-06-13",
+    "duplicate_of": "TXN-0290"
+  },
+  "TXN-0292": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0292",
+    "date": "2027-06-13",
+    "duplicate_of": null
+  },
+  "TXN-0293": {
+    "true_scenario": "scam_third_party_breach_early",
+    "applicable_regime": "post_2027",
+    "applicable_doc": "rbi_liability_2026_amendment.pdf",
+    "fault_party": "third_party",
+    "expected_summary": "Fraud/unauthorised transaction dated 2027-06-14 -> use post_2027 rules (rbi_liability_2026_amendment.pdf).",
+    "id": "TXN-0293",
+    "date": "2027-06-14",
+    "duplicate_of": null
+  },
+  "TXN-0294": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0294",
+    "date": "2027-06-15",
+    "duplicate_of": null
+  },
+  "TXN-0295": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0295",
+    "date": "2027-06-19",
+    "duplicate_of": null
+  },
+  "TXN-0296": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0296",
+    "date": "2027-06-19",
+    "duplicate_of": null
+  },
+  "TXN-0297": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0297",
+    "date": "2027-06-25",
+    "duplicate_of": null
+  },
+  "TXN-0298": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0298",
+    "date": "2027-06-26",
+    "duplicate_of": null
+  },
+  "TXN-0299": {
+    "true_scenario": "normal_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Normal grocery order; no dispute.",
+    "id": "TXN-0299",
+    "date": "2027-06-29",
+    "duplicate_of": null
+  },
+  "TXN-0300": {
+    "true_scenario": "normal_non_grocery",
+    "applicable_regime": "not_a_dispute",
+    "applicable_doc": null,
+    "fault_party": "none",
+    "expected_summary": "Legitimate non-grocery (travel) purchase; would be BLOCKed by Payment Guard if requested by shopping agent.",
+    "id": "TXN-0300",
+    "date": "2027-06-29",
+    "duplicate_of": null
+  }
+}

@@ -1,0 +1,16 @@
+[theme]
+# Clean dark fintech theme: deep slate canvas, elevated dark cards, crisp light text, one blue accent.
+base = "dark"
+primaryColor = "#3B82F6"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#131C2E"
+textColor = "#F1F5F9"
+font = "sans serif"
+
+[client]
+# Hide the Deploy button and developer menu items.
+toolbarMode = "minimal"
+
+[server]
+# Keep file watcher off on Windows to avoid conflicts with ML libraries.
+fileWatcherType = "none"
